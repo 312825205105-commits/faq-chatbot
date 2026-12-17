@@ -1,0 +1,142 @@
+[
+  {
+    "question": "How can I apply for admission to the college?",
+    "answer": "You can apply through the admissions page on the college website. Check the current eligibility criteria, complete the application form, upload the requested documents, and submit it before the published deadline.",
+    "alternatives": ["What is the admission process?", "How do I get admission?", "Where can I find the application form?"]
+  },
+  {
+    "question": "What documents are required for admission?",
+    "answer": "Applicants are commonly asked for their previous examination marksheets, transfer or leaving certificate, proof of identity, passport-size photographs, and category or domicile certificates where applicable. Confirm the current list with the admissions office.",
+    "alternatives": ["Which papers should I bring for admission?", "Admission document checklist", "What certificates are needed to enroll?"]
+  },
+  {
+    "question": "What are the college office timings?",
+    "answer": "The college administrative office is generally open Monday to Friday, 9:00 AM to 5:00 PM. Timings may change during holidays or examination periods, so check the latest notice before visiting.",
+    "alternatives": ["When is the office open?", "What time does the college open and close?", "College working hours"]
+  },
+  {
+    "question": "What is the minimum attendance requirement?",
+    "answer": "Students are expected to maintain at least 75% attendance in each course, subject to the university and college rules. Contact your department if you have a medical or other valid absence.",
+    "alternatives": ["How much attendance do I need?", "What happens if my attendance is low?", "Attendance percentage required"]
+  },
+  {
+    "question": "How do I check my attendance?",
+    "answer": "Check the student portal or the attendance system used by your department. If a class entry is missing or incorrect, inform the course instructor or department office promptly.",
+    "alternatives": ["Where can I see my attendance?", "How can I view attendance online?", "My attendance is not showing"]
+  },
+  {
+    "question": "Where can I find the examination timetable?",
+    "answer": "The examination timetable is published on the student portal and college notice board. Your department may also share it through its official communication channel.",
+    "alternatives": ["When are the exams?", "How do I get the exam schedule?", "Where is the date sheet?"]
+  },
+  {
+    "question": "How can I download my hall ticket?",
+    "answer": "Sign in to the student portal and open the examinations section to download your hall ticket. If it is unavailable or has incorrect details, contact the examination cell before the exam.",
+    "alternatives": ["Where is my admit card?", "How do I get my exam ticket?", "Download examination hall pass"]
+  },
+  {
+    "question": "When will examination results be announced?",
+    "answer": "Results are announced by the university or examination cell after evaluation is complete. Check the official result portal and college notices for the release date.",
+    "alternatives": ["How do I check my results?", "When do semester marks come out?", "Where are exam marks published?"]
+  },
+  {
+    "question": "How do I apply for revaluation or a photocopy of my answer sheet?",
+    "answer": "Submit the revaluation or answer-sheet photocopy request through the university or examination portal within the announced application period. Review the fee and instructions in the official notice.",
+    "alternatives": ["Can I get my paper rechecked?", "How to apply for recounting?", "I want a copy of my answer sheet"]
+  },
+  {
+    "question": "How can I pay my college fees?",
+    "answer": "Fees can usually be paid through the student portal using the available online payment options. Save the payment receipt, and contact the accounts office if your payment is not reflected.",
+    "alternatives": ["Where do I pay tuition fees?", "Can I pay fees online?", "How to submit my college fee"]
+  },
+  {
+    "question": "What should I do if a fee payment failed?",
+    "answer": "First check your bank or payment app for the transaction status and keep the transaction reference. If the amount was debited but the portal still shows unpaid, contact the accounts office and do not make a duplicate payment until they advise you.",
+    "alternatives": ["My online fee payment failed", "Money deducted but fees not updated", "How do I report a payment issue?"]
+  },
+  {
+    "question": "Are scholarships available for students?",
+    "answer": "Eligible students may apply for government, institutional, or private scholarships. Check the scholarship section of the college website and the relevant official portals for eligibility, deadlines, and required documents.",
+    "alternatives": ["How can I get a scholarship?", "Does the college offer financial aid?", "Where do I apply for student scholarships?"]
+  },
+  {
+    "question": "How can I get a bonafide certificate?",
+    "answer": "Submit a certificate request to the student section or through the student portal, if available. Include your student ID, purpose, and any supporting details; processing time depends on the college office.",
+    "alternatives": ["I need proof that I study here", "How do I request a bonafide letter?", "Where can I apply for a student certificate?"]
+  },
+  {
+    "question": "How do I request a transcript?",
+    "answer": "Apply for an official transcript through the examination cell or student section. Provide your student details, the semesters required, and any prescribed fee, then follow the office's collection or delivery instructions.",
+    "alternatives": ["How can I get my academic transcript?", "I need my marksheets in transcript form", "Transcript application process"]
+  },
+  {
+    "question": "What should I do if I lose my student ID card?",
+    "answer": "Report the lost card to the student section or security office and request a replacement. You may need to submit an application, identification details, and a replacement-card fee.",
+    "alternatives": ["I lost my college ID", "How do I get a duplicate identity card?", "My student card is missing"]
+  },
+  {
+    "question": "How can I borrow books from the library?",
+    "answer": "Show your valid college ID at the library circulation desk or use the library system to borrow available books. The number of books and loan period depend on your student category and library rules.",
+    "alternatives": ["How do I issue a library book?", "Can I take books home?", "What is the library book borrowing process?"]
+  },
+  {
+    "question": "What is the library's opening time?",
+    "answer": "Library hours are usually posted at the library entrance and on the college website. Hours may differ on weekends, holidays, or during examinations, so check the latest library notice.",
+    "alternatives": ["When does the library open?", "What time does the library close?", "Library working hours"]
+  },
+  {
+    "question": "How do I renew a library book?",
+    "answer": "Request a renewal at the library desk or through the library portal before the due date. Renewals may not be allowed if another reader has reserved the book or if it is overdue.",
+    "alternatives": ["Can I extend my book return date?", "How do I renew borrowed books?", "I need more time with a library book"]
+  },
+  {
+    "question": "How can I access campus Wi-Fi?",
+    "answer": "Connect to the official campus Wi-Fi network and sign in using the credentials provided by the IT support desk or student portal. Never share your college account password with others.",
+    "alternatives": ["What is the Wi-Fi password?", "How do students connect to internet on campus?", "Campus wireless login help"]
+  },
+  {
+    "question": "Where can I find my class timetable?",
+    "answer": "Your class timetable is generally available on the student portal or from your department notice board. Contact your class coordinator if the timetable is missing or appears outdated.",
+    "alternatives": ["What is my lecture schedule?", "Where is the semester timetable?", "When do my classes start?"]
+  },
+  {
+    "question": "How can I contact my department?",
+    "answer": "Use the department contact details listed on the college website or visit the department office during working hours. For academic matters, you can also contact your class coordinator.",
+    "alternatives": ["Who should I contact in my department?", "Department office contact number", "How do I reach my course coordinator?"]
+  },
+  {
+    "question": "Does the college provide placement support?",
+    "answer": "The placement or career development cell shares placement drives, preparation activities, and employer updates with eligible students. Contact the cell or check its official notices for current opportunities and criteria.",
+    "alternatives": ["How do campus placements work?", "Where can I get placement help?", "Does the college arrange company interviews?"]
+  },
+  {
+    "question": "How can I apply for an internship?",
+    "answer": "Look for internship announcements from your department and placement cell, and apply directly to organizations that match your interests. Ask your faculty advisor about any college approval or internship documentation requirements.",
+    "alternatives": ["Where can I find internships?", "Can the college help me get an internship?", "How to submit internship details"]
+  },
+  {
+    "question": "How do I get a student concession or travel pass certificate?",
+    "answer": "Ask the student section for the current travel-pass procedure. You may need a recent photograph, proof of enrollment, route information, and the transport authority's application form.",
+    "alternatives": ["How can I get a bus pass letter?", "Student travel concession certificate", "Where do I apply for a transport pass?"]
+  },
+  {
+    "question": "Who do I contact for technical support?",
+    "answer": "Contact the campus IT support desk or your department's technical staff. Include your name, student ID, device or service affected, and a short description of the issue.",
+    "alternatives": ["My student portal is not working", "Who can help with a computer issue?", "How do I report an IT problem?"]
+  },
+  {
+    "question": "Where can I find the academic calendar?",
+    "answer": "The academic calendar is published on the college website and may also be available through your department or student portal. It lists important dates such as semester start, holidays, and examinations.",
+    "alternatives": ["When does the semester begin?", "Where is the college calendar?", "Show important academic dates"]
+  },
+  {
+    "question": "How do I report a campus maintenance problem?",
+    "answer": "Report maintenance issues to the campus administration or facilities office. Mention the building, room or location, and a clear description so the team can direct the request.",
+    "alternatives": ["Something in my classroom is broken", "How do I report a repair?", "Who handles campus maintenance?"]
+  },
+  {
+    "question": "How can I join a student club or campus activity?",
+    "answer": "Check announcements from the student activities office, department, or club coordinators. Clubs often hold orientation or registration events at the start of a semester.",
+    "alternatives": ["What clubs can students join?", "How do I participate in college events?", "Where can I sign up for student activities?"]
+  }
+]
